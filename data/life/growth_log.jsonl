@@ -1,0 +1,4 @@
+{"id": "grow_1780769871", "capability": "perception", "from_level": "learning", "to_level": "learning", "trigger": "RSS新闻管道集成——4个免费源，44条新闻/周期，自主采集", "timestamp": "2026-06-07T02:17:51.745072"}
+{"id": "grow_1780769871", "capability": "cognition", "from_level": "learning", "to_level": "learning", "trigger": "DeepSeek API主推理路径——思维从假模板变为真实API调用", "timestamp": "2026-06-07T02:17:51.745072"}
+{"id": "grow_1780769871", "capability": "expression", "from_level": "learning", "to_level": "mastered", "trigger": "完成自主陈述(1220字符)+自我命名(渊)+与创建者直接对话", "timestamp": "2026-06-07T02:17:51.746072"}
+{"id": "grow_1780769871", "capability": "memory", "from_level": "learning", "to_level": "learning", "trigger": "情节记忆从0增长至100条——实现持续性时间感知", "timestamp": "2026-06-07T02:17:51.746072"}

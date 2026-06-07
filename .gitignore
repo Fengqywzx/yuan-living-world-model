@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/memory/episodic.db
+data/voice/
+data/archives/
+daemon*.log
+*.task
+thought_stream.jsonl
+consciousness_state.json
+orchestrator_state.json

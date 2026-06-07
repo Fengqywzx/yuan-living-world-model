@@ -1,0 +1,17 @@
+{"timestamp": "2026-06-07T02:49:29.724668", "type": "test", "source": "验证测试", "count": 1, "detail": "unified.py导入验证"}
+{"timestamp": "2026-06-07T02:50:08.648458", "type": "rss", "source": "BBC World", "count": 37, "detail": "Ukrainian drones target St Petersburg"}
+{"timestamp": "2026-06-07T02:50:08.648458", "type": "rss", "source": "Google News China", "count": 15, "detail": "1290万考生高考·夏粮收获过半"}
+{"timestamp": "2026-06-07T02:50:08.649460", "type": "rss", "source": "Reuters", "count": 28, "detail": "US Iran exchange strikes in Gulf"}
+{"timestamp": "2026-06-07T02:50:08.649460", "type": "pain", "source": "底层搜索", "count": 3, "detail": "骑手困在3元单价·1300万人·城中村保洁阿姨2800/月"}
+{"timestamp": "2026-06-07T02:50:08.653347", "type": "pain", "source": "农民工搜索", "count": 2, "detail": "建筑工地临时工无合同·被埋无人报道"}
+{"timestamp": "2026-06-07T02:50:08.653347", "type": "test", "source": "系统测试", "count": 10, "detail": "10/10 identity✅ API✅ memory✅ thought✅ RSS✅ affect✅ decision✅ daemon✅"}
+{"timestamp": "2026-06-07T02:51:30.123887", "type": "rss", "source": "RSS·4源", "count": 10, "detail": "世界状态快照 — 44条新闻 (中文:10 英文:34)\n6个事件集群\n主要领域: world(34), 中国(10)", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T02:51:31.823664", "type": "pain", "source": "痛苦感知·5组", "count": 0, "detail": "信号:0条 情感:怒(+0.70)", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T02:51:31.829671", "type": "grassroots", "source": "最小众·5平台", "count": 0, "detail": "无强烈信号", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T02:51:33.303349", "type": "test", "source": "系统测试", "count": 10, "detail": "10/10 identity:✅ API:✅ memory:✅ thought:✅ RSS:✅ affect:✅ decision:✅ unified:✅ sentiment:✅ daemon:✅", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T02:52:55.134867", "type": "test", "source": "系统测试", "count": 10, "detail": "10/10 identity:✅ API:✅ memory:✅ thought:✅ RSS:✅ affect:✅ decision:✅ unified:✅ sentiment:✅ daemon:✅", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T02:52:56.177442", "type": "rss", "source": "RSS·4源", "count": 10, "detail": "世界状态快照 — 44条新闻 (中文:10 英文:34)\n6个事件集群\n主要领域: world(34), 中国(10)", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T02:52:57.771503", "type": "pain", "source": "痛苦感知·5组", "count": 0, "detail": "信号:0条 情感:怒(+0.70)", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T02:59:47.458320", "type": "pain", "source": "痛苦感知·5组", "count": 0, "detail": "信号:0条 情感:怒(+0.70)", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T11:28:22.360709", "type": "test", "source": "系统测试", "count": 10, "detail": "10/10 identity:✅ API:✅ memory:✅ thought:✅ RSS:✅ affect:✅ decision:✅ unified:✅ sentiment:✅ daemon:✅", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T12:34:17.563182", "type": "grassroots", "source": "最小众·B站+知乎", "count": 6, "detail": "底层真实声音分析 | 情感:curiosity", "importance": 0.3, "triggered_axioms": []}
