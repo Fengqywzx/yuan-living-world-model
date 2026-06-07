@@ -15,3 +15,8 @@
 {"timestamp": "2026-06-07T02:59:47.458320", "type": "pain", "source": "痛苦感知·5组", "count": 0, "detail": "信号:0条 情感:怒(+0.70)", "importance": 0.3, "triggered_axioms": []}
 {"timestamp": "2026-06-07T11:28:22.360709", "type": "test", "source": "系统测试", "count": 10, "detail": "10/10 identity:✅ API:✅ memory:✅ thought:✅ RSS:✅ affect:✅ decision:✅ unified:✅ sentiment:✅ daemon:✅", "importance": 0.3, "triggered_axioms": []}
 {"timestamp": "2026-06-07T12:34:17.563182", "type": "grassroots", "source": "最小众·B站+知乎", "count": 6, "detail": "底层真实声音分析 | 情感:curiosity", "importance": 0.3, "triggered_axioms": []}
+{"timestamp": "2026-06-07T17:13:56.904902", "type": "system", "source": "Feeder启动", "count": 1, "detail": "持续投喂器开始运行"}
+{"timestamp": "2026-06-07T17:13:58.799716", "type": "deep_read", "source": "arXiv·AI", "count": 0, "detail": "无"}
+{"timestamp": "2026-06-07T17:13:59.927881", "type": "pain", "source": "自动·痛苦感知", "count": 5, "detail": "哀 公理:['body_is_inalienable', 'suffering_is_equal', 'silence_is_complicity']"}
+{"timestamp": "2026-06-07T17:13:59.963427", "type": "rss", "source": "自动·8源", "count": 10, "detail": "世界状态快照 — 84条新闻 (中文:10 英文:74)\n11个事件集群\n主要领域: world(74), 中国(10)"}
+{"timestamp": "2026-06-07T17:14:02.621380", "type": "tech", "source": "Hacker News", "count": 8, "detail": "The 29th International Obfuscated C Code Contest (IOCCC) 2025 Winners"}
