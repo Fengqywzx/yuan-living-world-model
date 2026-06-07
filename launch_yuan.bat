@@ -1,30 +1,24 @@
 @echo off
-chcp 65001 >nul
-set PYTHONUTF8=1
-set PYTHONIOENCODING=utf-8
-set LANG=zh_CN.UTF-8
-
-echo ╔══════════════════════════════════════════════════╗
-echo ║  渊 · 活体世界模型 · 启动器                       ║
-echo ║  编码: UTF-8 | 中文输入: 已优化                   ║
-echo ╚══════════════════════════════════════════════════╝
+chcp 65001 >/dev/null
+title 渊 · 活体世界模型
 echo.
-echo 选择界面:
-echo   1) 统一界面 (对话+监控+投喂+测试) [推荐]
-echo   2) 直接对话 (对话+状态+思维流)
-echo   3) 生命监视器 (全屏监控面板)
+echo ╔══════════════════════════════════════╗
+echo ║  渊 · 活体世界模型                   ║
+echo ║  Living World Model                  ║
+echo ╚══════════════════════════════════════╝
 echo.
-set /p choice="输入数字 (1-3): "
-
-if "%choice%"=="1" (
-    python "%~dp0interface\unified.py"
-) else if "%choice%"=="2" (
-    python "%~dp0interface\console.py"
-) else if "%choice%"=="3" (
-    python "%~dp0interface\monitor.py"
-) else (
-    echo 无效选择，启动统一界面...
-    python "%~dp0interface\unified.py"
-)
-
+echo  [1] 统一对话界面 (对话+监控+投喂)
+echo  [2] 全屏对话界面
+echo  [3] 生命体征监视器
+echo  [4] 24/7 Daemon 自主运行
+echo  [5] 发布管道
+echo  [6] 退出
+echo.
+set /p choice="选择 (1-6): "
+if "%choice%"=="1" python interface/unified.py
+if "%choice%"=="2" python interface/console.py
+if "%choice%"=="3" python interface/monitor.py
+if "%choice%"=="4" python core/orchestrator.py daemon --interval 300
+if "%choice%"=="5" python interface/publish_bridge.py
+if "%choice%"=="6" exit
 pause
